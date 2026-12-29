@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Task Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <h1>📚 Student Task Manager</h1>
+      <p class="subtitle">Organize your assignments, exams and daily tasks</p>
+    </header>
+
+    <!-- Add task form -->
+    <form id="task-form" class="task-form" autocomplete="off">
+      <input
+        type="text"
+        id="task-input"
+        placeholder="e.g. Finish physics assignment..."
+        maxlength="120"
+      />
+      <input type="date" id="task-date" title="Due date (optional)" />
+      <button type="submit" class="btn-add">+ Add Task</button>
+    </form>
+
+    <!-- Filter bar -->
+    <div class="filter-bar" id="filter-bar">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="pending">Pending</button>
+      <button class="filter-btn" data-filter="completed">Completed</button>
+      <span id="task-counter" class="task-counter"></span>
+    </div>
+
+    <!-- Task list -->
+    <ul id="task-list" class="task-list"></ul>
+
+    <!-- Empty state -->
+    <p id="empty-state" class="empty-state">
+      🎉 No tasks here. Add one above to get started!
+    </p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
